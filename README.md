@@ -26,4 +26,4 @@ Choose comfortable, compact, or relaxed spacing, minimal, accented, or article h
 2. Double-click the downloaded `.typora-theme` and confirm installation, or use **Preferences → View → Install from Local File**.
 3. Choose **Merino Prose** in the theme menu or in **Preferences → View**. Select it for both light and dark themes to follow your system appearance.
 
-Installing the package also updates an existing Merino installation. To remove the theme, use **Preferences → Extensions**. [Official Typora installation guide](https://themes.typora.io/doc/#install)
+Installing the package also updates an existing Merino installation. To remove the theme, use **Preferences → Extensions**. [Official Typora installation guide](https://docs.typora.io/extensions/themes#packaging)
