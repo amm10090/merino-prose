@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="zh-CN" data-ty-theme="local-preview.merino/merino" data-appearance="dark" data-ty-blockquote="bar" data-ty-code-block="card" data-ty-table="card" data-ty-link-underline="always" data-ty-chrome-sidebar="solid" data-ty-chrome-detail="solid"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>潮汐观测手记 · 宽松 / 文章</title>
+<style>
+/* Mirrors the editor's default document style (packages/typemark/src/styles):
+ * the OS UI face at 17px, near-black borderless headings, an outlined
+ * inline-code chip, one blue accent, and soft neutral surfaces. Every value
+ * reads the theme token the editor uses (packages/common/src/theme) with the
+ * default look as its fallback, so the sheet still stands alone in exports
+ * without a theme and in the QuickLook preview. Theme variants key off the
+ * same <html> attributes as in the editor. */
+:root{color-scheme:light;background:var(--color-bg,#fff);color:var(--color-text,#2c2c2e);font-family:var(--ty-user-body-font,var(--ty-body-font,-apple-system,"SF Pro Text",system-ui,"Segoe UI Variable Text","Segoe UI","PingFang SC","Hiragino Sans GB",sans-serif))}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--color-bg,#fff)}
+body{line-height:var(--ty-line-height,1.62);letter-spacing:var(--ty-letter-spacing,-.006em);font-weight:var(--ty-font-weight,400);overflow-wrap:break-word;-webkit-font-smoothing:antialiased;background-image:var(--ty-bg-image,none)}
+.typora-export-content{width:min(calc(var(--ty-content-width,740px) + 96px),calc(100% - 64px));margin:0 auto;padding:48px 0 96px;font-size:var(--ty-font-size,17px)}
+.md-document{width:100%}
+h1,h2,h3,h4,h5,h6{margin:1.6em 0 .35em;font-family:var(--ty-heading-font,inherit);font-weight:var(--ty-heading-weight,700);font-style:var(--ty-heading-style,normal);line-height:var(--ty-heading-line-height,1.24);letter-spacing:var(--ty-heading-letter-spacing,-.02em);text-align:var(--ty-heading-align,start);text-transform:var(--ty-heading-transform,none);color:var(--color-heading,#1a1a1c);background-repeat:no-repeat}
+h1{font-size:var(--ty-h1-size,2.05em);margin:var(--ty-h1-margin-top,0) 0 var(--ty-h1-margin-bottom,.42em);font-weight:var(--ty-h1-weight,var(--ty-heading-weight,700));font-style:var(--ty-h1-style,var(--ty-heading-style,normal));line-height:var(--ty-h1-line-height,var(--ty-heading-line-height,1.24));letter-spacing:var(--ty-h1-letter-spacing,-.026em);text-align:var(--ty-h1-align,var(--ty-heading-align,start));text-transform:var(--ty-h1-transform,var(--ty-heading-transform,none));color:var(--ty-h1-color,var(--color-heading,#1a1a1c));padding-bottom:var(--ty-h1-rule-gap,0);background-image:linear-gradient(var(--ty-h1-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))),var(--ty-h1-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))));background-size:var(--ty-h1-rule-length,100%) var(--ty-h1-rule-width,0px);background-position:var(--ty-h1-rule-x,left) bottom}
+h2{font-size:var(--ty-h2-size,1.42em);margin:var(--ty-h2-margin-top,1.95em) 0 var(--ty-h2-margin-bottom,.42em);font-weight:var(--ty-h2-weight,var(--ty-heading-weight,700));font-style:var(--ty-h2-style,var(--ty-heading-style,normal));line-height:var(--ty-h2-line-height,var(--ty-heading-line-height,1.24));letter-spacing:var(--ty-h2-letter-spacing,var(--ty-heading-letter-spacing,-.02em));text-align:var(--ty-h2-align,var(--ty-heading-align,start));text-transform:var(--ty-h2-transform,var(--ty-heading-transform,none));color:var(--ty-h2-color,var(--color-heading,#1a1a1c));padding-bottom:var(--ty-h2-rule-gap,0);background-image:linear-gradient(var(--ty-h2-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))),var(--ty-h2-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))));background-size:var(--ty-h2-rule-length,100%) var(--ty-h2-rule-width,0px);background-position:var(--ty-h2-rule-x,left) bottom}
+h3{font-size:var(--ty-h3-size,1.15em);margin:var(--ty-h3-margin-top,1.6em) 0 var(--ty-h3-margin-bottom,.35em);font-weight:var(--ty-h3-weight,var(--ty-heading-weight,700));font-style:var(--ty-h3-style,var(--ty-heading-style,normal));line-height:var(--ty-h3-line-height,var(--ty-heading-line-height,1.24));letter-spacing:var(--ty-h3-letter-spacing,var(--ty-heading-letter-spacing,-.02em));text-align:var(--ty-h3-align,var(--ty-heading-align,start));text-transform:var(--ty-h3-transform,var(--ty-heading-transform,none));color:var(--ty-h3-color,var(--color-heading,#1a1a1c));padding-bottom:var(--ty-h3-rule-gap,0);background-image:linear-gradient(var(--ty-h3-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))),var(--ty-h3-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))));background-size:var(--ty-h3-rule-length,100%) var(--ty-h3-rule-width,0px);background-position:var(--ty-h3-rule-x,left) bottom}
+h4{font-size:var(--ty-h4-size,1em);margin:var(--ty-h4-margin-top,1.45em) 0 var(--ty-h4-margin-bottom,.3em);font-weight:var(--ty-h4-weight,var(--ty-heading-weight,700));font-style:var(--ty-h4-style,var(--ty-heading-style,normal));line-height:var(--ty-h4-line-height,var(--ty-heading-line-height,1.24));letter-spacing:var(--ty-h4-letter-spacing,var(--ty-heading-letter-spacing,-.02em));text-align:var(--ty-h4-align,var(--ty-heading-align,start));text-transform:var(--ty-h4-transform,var(--ty-heading-transform,none));color:var(--ty-h4-color,var(--color-muted,#86868b));padding-bottom:var(--ty-h4-rule-gap,0);background-image:linear-gradient(var(--ty-h4-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))),var(--ty-h4-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))));background-size:var(--ty-h4-rule-length,100%) var(--ty-h4-rule-width,0px);background-position:var(--ty-h4-rule-x,left) bottom}
+h5{font-size:var(--ty-h5-size,1em);margin:var(--ty-h5-margin-top,1.6em) 0 var(--ty-h5-margin-bottom,.35em);font-weight:var(--ty-h5-weight,var(--ty-heading-weight,700));font-style:var(--ty-h5-style,var(--ty-heading-style,normal));line-height:var(--ty-h5-line-height,var(--ty-heading-line-height,1.24));letter-spacing:var(--ty-h5-letter-spacing,var(--ty-heading-letter-spacing,-.02em));text-align:var(--ty-h5-align,var(--ty-heading-align,start));text-transform:var(--ty-h5-transform,var(--ty-heading-transform,none));color:var(--ty-h5-color,var(--color-muted,#86868b));padding-bottom:var(--ty-h5-rule-gap,0);background-image:linear-gradient(var(--ty-h5-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))),var(--ty-h5-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))));background-size:var(--ty-h5-rule-length,100%) var(--ty-h5-rule-width,0px);background-position:var(--ty-h5-rule-x,left) bottom}
+h6{font-size:var(--ty-h6-size,1em);margin:var(--ty-h6-margin-top,1.6em) 0 var(--ty-h6-margin-bottom,.35em);font-weight:var(--ty-h6-weight,var(--ty-heading-weight,700));font-style:var(--ty-h6-style,var(--ty-heading-style,normal));line-height:var(--ty-h6-line-height,var(--ty-heading-line-height,1.24));letter-spacing:var(--ty-h6-letter-spacing,var(--ty-heading-letter-spacing,-.02em));text-align:var(--ty-h6-align,var(--ty-heading-align,start));text-transform:var(--ty-h6-transform,var(--ty-heading-transform,none));color:var(--ty-h6-color,var(--color-muted,#86868b));padding-bottom:var(--ty-h6-rule-gap,0);background-image:linear-gradient(var(--ty-h6-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))),var(--ty-h6-rule-color,var(--ty-heading-rule-color,var(--color-heading-border,#e6e6ea))));background-size:var(--ty-h6-rule-length,100%) var(--ty-h6-rule-width,0px);background-position:var(--ty-h6-rule-x,left) bottom}
+p{margin:var(--ty-paragraph-spacing,.85em) 0;text-align:var(--ty-text-align,inherit)}
+strong{font-weight:var(--ty-strong-weight,650);color:var(--ty-strong-color,var(--color-heading,#1a1a1c))}
+a{color:var(--color-link,oklch(0.58 0.17 258));text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;text-decoration-color:color-mix(in oklab,var(--color-link,oklch(0.58 0.17 258)) 32%,transparent)}
+a:hover{text-decoration-color:currentColor}
+:root[data-ty-link-underline="always"] a{text-decoration-color:currentColor}
+:root[data-ty-link-underline="hover"] a:not(:hover){text-decoration-color:transparent}
+:root[data-ty-link-underline="none"] a{text-decoration:none}
+blockquote{margin-block:1.2em;margin-inline:var(--ty-blockquote-indent,0) 0;padding:14px 20px;color:var(--ty-blockquote-color,var(--color-blockquote,#2c2c2e));font-style:var(--ty-blockquote-style,normal);background:var(--ty-blockquote-bg,var(--color-muted-bg,#f7f7f9));border-inline-start:var(--ty-blockquote-bar-width,4px) solid var(--color-blockquote-border,oklch(0.58 0.17 258))}
+:root[data-ty-blockquote="bar"] blockquote{padding-block:0;padding-inline:1em 0;background:var(--ty-blockquote-bg,transparent)}
+:root[data-ty-blockquote="plain"] blockquote{padding-block:0;padding-inline:1em 0;background:var(--ty-blockquote-bg,transparent);border-inline-start:0}
+blockquote>*:first-child{margin-top:0}blockquote>*:last-child{margin-bottom:0}
+ul,ol{margin:.85em 0;padding-inline-start:2em}
+li{margin:.42em 0}
+.md-list-tight>li>p{margin:0}
+ul>li::marker{color:var(--ty-list-marker-color,var(--color-accent,oklch(0.58 0.17 258)));font-size:1.1em}
+ol>li::marker{color:var(--ty-list-marker-color,var(--color-muted,#86868b))}
+:root[data-ty-list-bullet="circle"] ul>li{list-style-type:circle}
+:root[data-ty-list-bullet="square"] ul>li{list-style-type:square}
+mark{background:var(--color-highlight-bg,#fff3bf);color:inherit;padding:.1em .2em;border-radius:4px}
+mark code{background:transparent;border-color:rgba(44,44,46,.2)}
+ins.md-critic{color:#1a7f37;text-decoration-color:currentColor}del.md-critic{color:#cf222e}
+hr{height:var(--ty-hr-thickness,1px);margin:2.5em 0;border:0;background:var(--color-hr,#e6e6ea)}
+sup.md-footnote a{text-decoration:none}
+section.footnotes{font-size:.88em}section.footnotes>hr{margin:3em 0 1.5em}.footnote-backref{text-decoration:none}
+code{direction:ltr;unicode-bidi:isolate;padding:.12em .42em;border:1px solid var(--ty-inline-code-border,var(--color-code-border,#e6e6ea));border-radius:var(--ty-inline-code-radius,var(--radius-chip,6px));background:var(--color-inline-code-bg,#fbfbfc);color:var(--ty-inline-code-color,inherit);font-family:var(--font-mono,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace);font-size:.87em}
+pre{margin:1.25em 0 1.25em var(--ty-code-block-indent,0);padding:16px 18px;overflow:auto;border:1px solid var(--ty-code-block-border,var(--color-code-border,#e6e6ea));border-radius:var(--ty-code-block-radius,var(--radius-surface,10px));background:var(--color-code-bg,#fafbfc);color:var(--ty-code-block-color,inherit);white-space:pre-wrap;font-size:var(--ty-code-font-size,.85em);line-height:1.62}
+:root[data-ty-code-block="outline"] pre{background:transparent}
+:root[data-ty-code-block="flat"] pre{border-color:var(--ty-code-block-border,transparent);border-radius:var(--ty-code-block-radius,0)}
+pre code{padding:0;border:0;background:transparent;font-size:100%}
+.md-hl{color:var(--shiki-light,inherit);font-weight:var(--shiki-light-font-weight,inherit);font-style:var(--shiki-light-font-style,inherit);text-decoration:var(--shiki-light-text-decoration,inherit)}
+:root[data-appearance="dark"] .md-hl{color:var(--shiki-dark,inherit);font-weight:var(--shiki-dark-font-weight,inherit);font-style:var(--shiki-dark-font-style,inherit);text-decoration:var(--shiki-dark-text-decoration,inherit)}
+table{display:table;width:100%;border-collapse:separate;border-spacing:0;margin:1.35em 0;font-size:.95em}
+th,td{padding:10px 15px;text-align:left;border:0;border-bottom:1px solid var(--color-table-border,#e6e6ea)}
+tr>*:first-child{border-inline-start:1px solid var(--color-table-border,#e6e6ea)}
+tr>*:last-child{border-inline-end:1px solid var(--color-table-border,#e6e6ea)}
+tr:first-child>*{border-top:1px solid var(--color-table-border,#e6e6ea)}
+thead tr:first-child>*:first-child,table>tr:first-child>*:first-child,tbody:first-child>tr:first-child>*:first-child{border-top-left-radius:10px}
+thead tr:first-child>*:last-child,table>tr:first-child>*:last-child,tbody:first-child>tr:first-child>*:last-child{border-top-right-radius:10px}
+tbody tr:last-child>*:first-child,table>tr:last-child>*:first-child{border-bottom-left-radius:10px}
+tbody tr:last-child>*:last-child,table>tr:last-child>*:last-child{border-bottom-right-radius:10px}
+th{font-weight:650;color:var(--color-heading,#1a1a1c);background:var(--ty-th-bg,var(--color-th-bg,#f7f7f9));text-transform:var(--ty-th-transform,none)}
+tr:nth-child(odd):not(:first-child)>td{background:var(--ty-table-stripe,transparent)}
+:root:is([data-ty-table="grid"],[data-ty-table="lines"],[data-ty-table="plain"]) table *{border-radius:0!important}
+:root[data-ty-table="grid"] :is(th,td){border-inline-end:1px solid var(--color-table-border,#e6e6ea)}
+:root:is([data-ty-table="lines"],[data-ty-table="plain"]) tr>*{border-inline-start:0;border-inline-end:0}
+:root:is([data-ty-table="lines"],[data-ty-table="plain"]) th{background:var(--ty-th-bg,transparent);border-top:0;border-bottom:2px solid var(--color-table-border,#e6e6ea)}
+:root[data-ty-table="plain"] td{border:0}
+td code,th code{background:transparent;border:0;padding:0}
+img,svg{max-width:100%;height:auto}
+figure{margin:1.25em auto;text-align:center}
+.math-display{margin:1em 0;overflow-x:auto;text-align:center}
+.math-inline{display:inline-block;max-width:100%}
+.md-diagram-export{padding:12px;overflow:auto}
+.md-alert{margin:1.2em 0;padding:13px 20px 15px;background:#f7f7f9;border:0;border-inline-start:4px solid #0969da}
+.md-alert>*:first-child{margin-top:0}.md-alert>*:last-child{margin-bottom:0}
+.md-alert-title{margin:0 0 .1em;font-size:.84em;font-weight:650;letter-spacing:.02em;line-height:1.5}
+.md-alert-tip{border-inline-start-color:#1a7f37}.md-alert-text-tip,.md-alert-tip .md-alert-title{color:#1a7f37}
+.md-alert-note{border-inline-start-color:#0969da}.md-alert-text-note,.md-alert-note .md-alert-title{color:#0969da}
+.md-alert-important{border-inline-start-color:#8250df}.md-alert-text-important,.md-alert-important .md-alert-title{color:#8250df}
+.md-alert-warning{border-inline-start-color:#9a6700}.md-alert-text-warning,.md-alert-warning .md-alert-title{color:#9a6700}
+.md-alert-caution{border-inline-start-color:#cf222e}.md-alert-text-caution,.md-alert-caution .md-alert-title{color:#cf222e}
+.md-alert-text-container{display:inline-flex;align-items:center}
+.md-alert-text-container::after{content:attr(data-text);margin-inline-start:.45em;text-transform:capitalize}
+.md-alert-text svg{position:relative;top:.0625em;overflow:visible;fill:currentColor}
+.typora-export-sidebar{position:fixed;inset:0 auto 0 0;width:260px;padding:28px 16px;overflow:auto;border-right:1px solid #e6e6ea;background:#fafbfc}
+.typora-export-sidebar a{display:block;padding:4px 8px;color:#2c2c2e;font-size:13px;text-decoration:none}
+.typora-export-outline-level-2{padding-left:20px!important}.typora-export-outline-level-3{padding-left:32px!important}
+.typora-export-outline-level-4,.typora-export-outline-level-5,.typora-export-outline-level-6{padding-left:44px!important}
+.typora-export--with-sidebar .typora-export-content{margin-left:calc(260px + max(0px,(100vw - 1120px)/2))}
+.typora-export--split-pages h1:not(:first-child){break-before:page}
+@page{margin:0}
+@media print{.typora-export-sidebar{display:none}.typora-export-content,.typora-export--with-sidebar .typora-export-content{width:auto;margin:0;padding:0}.typora-export--split-pages h1:not(:first-child){break-before:page}}
+</style><style>:root{color-scheme:dark}/* theme: local-preview.merino/merino */
+
+:root:where([data-ty-theme="local-preview.merino/merino"]) {
+  --theme-body-font: var(--theme-body-serif);
+  --ty-body-font: var(--theme-body-font);
+  --theme-body-serif: Charter, Georgia, "Noto Serif", "Songti SC", SimSun, "Noto Serif CJK SC", serif;
+  --theme-body-system: system-ui, sans-serif;
+  --theme-heading-font: Inter, "SF Pro Display", "Helvetica Neue", "Segoe UI", "Noto Sans", "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Micro Hei", sans-serif;
+  --ty-heading-font: var(--theme-body-serif);
+  --theme-mono-font: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, "Cascadia Mono", Consolas, "DejaVu Sans Mono", "Noto Sans Mono CJK SC", "PingFang SC", "HarmonyOS Sans SC", "Noto Sans SC", "Microsoft YaHei", "Noto Sans CJK SC", "WenQuanYi Micro Hei", monospace;
+  --font-mono: var(--theme-mono-font);
+  --theme-font-size: 16px;
+  --ty-font-size: var(--theme-font-size);
+  --theme-line-height: 1.94;
+  --ty-line-height: var(--theme-line-height);
+  --theme-letter-spacing: 0;
+  --ty-letter-spacing: var(--theme-letter-spacing);
+  --theme-content-width: 860px;
+  --ty-content-width: var(--theme-content-width);
+  --theme-paragraph-spacing: 1.25em;
+  --ty-paragraph-spacing: var(--theme-paragraph-spacing);
+  --theme-table-header-bg: color-mix(in srgb, var(--theme-window-divider) 29%, var(--color-bg));
+  --theme-table-stripe: color-mix(in srgb, var(--color-text) 3%, var(--color-bg));
+  --theme-quote-bg: color-mix(in srgb, var(--color-text) 3%, var(--color-bg));
+  --theme-heading: var(--color-text);
+  --color-heading: var(--theme-heading);
+  --theme-placeholder: var(--color-muted);
+  --color-placeholder: var(--theme-placeholder);
+  --theme-syntax-marker: var(--color-muted);
+  --color-md-char: var(--theme-syntax-marker);
+  --theme-del: var(--color-muted);
+  --color-del: var(--theme-del);
+  --theme-alert-note: var(--color-link);
+  --color-alert-note: var(--theme-alert-note);
+  --ty-heading-weight: 650;
+  --ty-heading-line-height: 1.35;
+  --ty-heading-letter-spacing: 0;
+  --ty-heading-rule-color: var(--theme-border-strong);
+  --ty-h1-size: 2.25em;
+  --ty-h1-weight: 700;
+  --ty-h1-margin-top: 1.16em;
+  --ty-h1-margin-bottom: 0.67em;
+  --ty-h1-rule-width: 1px;
+  --ty-h1-rule-length: 100px;
+  --ty-h1-rule-gap: 0.5em;
+  --ty-h1-rule-x: center;
+  --ty-h1-align: center;
+  --ty-h1-rule-color: var(--color-link);
+  --ty-h2-size: 1.625em;
+  --ty-h2-weight: 600;
+  --ty-h2-margin-top: 1.65em;
+  --ty-h2-margin-bottom: 0.63em;
+  --ty-h2-rule-width: 0px;
+  --ty-h2-rule-gap: 0px;
+  --ty-h3-size: 1.375em;
+  --ty-h3-margin-top: 1.56em;
+  --ty-h3-margin-bottom: 0.56em;
+  --ty-h3-rule-width: 0px;
+  --ty-h3-rule-gap: 0px;
+  --ty-h4-size: 1.1875em;
+  --ty-h4-margin-top: 1.46em;
+  --ty-h4-margin-bottom: 0.50em;
+  --ty-h5-size: 1.0625em;
+  --ty-h5-weight: 600;
+  --ty-h5-color: var(--color-muted);
+  --ty-h5-margin-top: 1.38em;
+  --ty-h5-margin-bottom: 0.45em;
+  --ty-h6-size: 1em;
+  --ty-h6-weight: 600;
+  --ty-h6-color: var(--color-muted);
+  --ty-h6-margin-top: 1.32em;
+  --ty-h6-margin-bottom: 0.40em;
+  --ty-blockquote-bar-width: 3px;
+  --color-blockquote-border: var(--color-accent);
+  --ty-blockquote-color: var(--color-text);
+  --ty-blockquote-bg: var(--theme-quote-bg);
+  --ty-blockquote-indent: 1em;
+  --ty-code-block-color: var(--color-text);
+  --ty-code-block-border: var(--color-code-border);
+  --ty-code-block-radius: 8px;
+  --ty-code-font-size: 0.875em;
+  --ty-code-block-indent: 0;
+  --ty-inline-code-color: var(--theme-inline-code-ink);
+  --ty-inline-code-border: var(--color-code-border);
+  --ty-inline-code-radius: 4px;
+  --color-table-border: var(--color-code-border);
+  --ty-th-bg: var(--theme-table-header-bg);
+  --ty-table-stripe: var(--theme-table-stripe);
+  --ty-strong-weight: 700;
+  --color-hr: var(--theme-border-strong);
+  --ty-hr-thickness: 1px;
+  --ty-list-marker-color: var(--color-muted);
+}
+
+@media (max-width: 0px) {
+:root:where([data-ty-theme="local-preview.merino/merino"]) {
+  --theme-bg: #ffffff;
+  --color-bg: var(--theme-bg);
+  --wb-page-bg: var(--theme-bg);
+  --theme-text: #1f2328;
+  --color-text: var(--theme-text);
+  --theme-caret: #0969da;
+  --color-caret: var(--theme-caret);
+  --theme-accent: #0969da;
+  --color-accent: var(--theme-accent);
+  --wb-accent: var(--theme-accent);
+  --theme-link: #0969da;
+  --color-link: var(--theme-link);
+  --theme-muted: #696d71;
+  --color-muted: var(--theme-muted);
+  --color-meta-content: var(--theme-muted);
+  --theme-surface: #f6f7f8;
+  --color-muted-bg: var(--theme-surface);
+  --theme-surface-hover: rgb(31 35 40 / 0.041);
+  --color-muted-bg-hover: var(--theme-surface-hover);
+  --theme-code-bg: #f8f9fb;
+  --color-code-bg: var(--theme-code-bg);
+  --theme-inline-code-bg: #f6f7f8;
+  --color-inline-code-bg: var(--theme-inline-code-bg);
+  --theme-border: #e7e9eb;
+  --color-code-border: var(--theme-border);
+  --color-hr: var(--theme-border);
+  --color-heading-border: var(--theme-border);
+  --color-table-border: var(--theme-border);
+  --color-html-border: var(--theme-border);
+  --color-math-block-border: var(--theme-border);
+  --theme-border-strong: #d1d2d5;
+  --theme-selection: color-mix(in srgb, var(--color-link) 30%, var(--color-bg));
+  --color-selection-bg: var(--theme-selection);
+  --theme-sidebar-selection: #dce9fa;
+  --theme-block-selection: rgb(6 103 216 / 0.14);
+  --color-block-selection-bg: var(--theme-block-selection);
+  --theme-highlight: rgb(186 125 0 / 0.22);
+  --color-highlight-bg: var(--theme-highlight);
+  --theme-inline-code-ink: #8250df;
+  --theme-sidebar-surface: #eceef2;
+  --theme-sidebar-hover: color-mix(in srgb, var(--color-link) 7%, var(--theme-sidebar-surface));
+  --theme-sidebar-pressed: color-mix(in srgb, var(--color-link) 15%, var(--theme-sidebar-surface));
+  --theme-sidebar-current-ink: #0754b3;
+  --theme-window-surface: #e2e7ef;
+  --theme-window-divider: #c9d0d9;
+  --theme-alert-tip: #116329;
+  --color-alert-tip: var(--theme-alert-tip);
+  --theme-alert-important: #8250df;
+  --color-alert-important: var(--theme-alert-important);
+  --theme-alert-warning: #9d5c00;
+  --color-alert-warning: var(--theme-alert-warning);
+  --theme-alert-caution: #cf222e;
+  --color-alert-caution: var(--theme-alert-caution);
+  --theme-alert-note-bg: #eff5fd;
+  --theme-alert-tip-bg: #e5ede6;
+  --theme-alert-important-bg: color-mix(in srgb, var(--color-alert-important) 8%, var(--color-bg));
+  --theme-alert-warning-bg: #f5ede5;
+  --theme-alert-caution-bg: #fee9e7;
+}
+}
+
+@media (min-width: 0px) {
+:root:where([data-ty-theme="local-preview.merino/merino"]) {
+  --theme-bg: #0d1117;
+  --color-bg: var(--theme-bg);
+  --wb-page-bg: var(--theme-bg);
+  --theme-text: #e6edf3;
+  --color-text: var(--theme-text);
+  --theme-caret: #2f81f7;
+  --color-caret: var(--theme-caret);
+  --theme-accent: #2f81f7;
+  --color-accent: var(--theme-accent);
+  --wb-accent: var(--theme-accent);
+  --theme-link: #58a6ff;
+  --color-link: var(--theme-link);
+  --theme-muted: #82878c;
+  --color-muted: var(--theme-muted);
+  --color-meta-content: var(--theme-muted);
+  --theme-surface: #222427;
+  --color-muted-bg: var(--theme-surface);
+  --theme-surface-hover: rgb(230 237 243 / 0.042);
+  --color-muted-bg-hover: var(--theme-surface-hover);
+  --theme-code-bg: #0f1319;
+  --color-code-bg: var(--theme-code-bg);
+  --theme-inline-code-bg: #222427;
+  --color-inline-code-bg: var(--theme-inline-code-bg);
+  --theme-border: #2e3135;
+  --color-code-border: var(--theme-border);
+  --color-hr: var(--theme-border);
+  --color-heading-border: var(--theme-border);
+  --color-table-border: var(--theme-border);
+  --color-html-border: var(--theme-border);
+  --color-math-block-border: var(--theme-border);
+  --theme-border-strong: #424549;
+  --theme-selection: color-mix(in srgb, var(--color-link) 31%, var(--color-bg));
+  --color-selection-bg: var(--theme-selection);
+  --theme-sidebar-selection: #1c324e;
+  --theme-block-selection: rgb(52 133 250 / 0.18);
+  --color-block-selection-bg: var(--theme-block-selection);
+  --theme-highlight: rgb(210 153 34 / 0.29);
+  --color-highlight-bg: var(--theme-highlight);
+  --theme-inline-code-ink: #d2a8ff;
+  --theme-sidebar-surface: #131519;
+  --theme-sidebar-hover: color-mix(in srgb, var(--color-link) 11%, var(--theme-sidebar-surface));
+  --theme-sidebar-pressed: color-mix(in srgb, var(--color-link) 19%, var(--theme-sidebar-surface));
+  --theme-sidebar-current-ink: #b2d5ff;
+  --theme-window-surface: #090d13;
+  --theme-window-divider: #3a434f;
+  --theme-alert-tip: #3fb950;
+  --color-alert-tip: var(--theme-alert-tip);
+  --theme-alert-important: #bc8cff;
+  --color-alert-important: var(--theme-alert-important);
+  --theme-alert-warning: #d29922;
+  --color-alert-warning: var(--theme-alert-warning);
+  --theme-alert-caution: #ff7b72;
+  --color-alert-caution: var(--theme-alert-caution);
+  --theme-alert-note-bg: #182536;
+  --theme-alert-tip-bg: #162822;
+  --theme-alert-important-bg: color-mix(in srgb, var(--color-alert-important) 13%, var(--color-bg));
+  --theme-alert-warning-bg: #27241f;
+  --theme-alert-caution-bg: #2e2125;
+}
+}
+
+:root:where([data-ty-theme="local-preview.merino/merino"]),
+:root:where([data-ty-theme="local-preview.merino/merino"]) .wb-sidebar,
+:root:where([data-ty-theme="local-preview.merino/merino"]) .wb-file-tree,
+:root:where([data-ty-theme="local-preview.merino/merino"]) .wb-workspace-search-pane {
+  --wb-sidebar-bg: var(--theme-sidebar-surface);
+  --wb-page-bg: var(--color-bg);
+  --wb-detail-bg: var(--theme-sidebar-surface);
+  --wb-text: var(--color-text);
+  --wb-text-muted: var(--color-muted);
+  --wb-text-faint: var(--color-muted);
+  --wb-chrome-border: var(--color-code-border);
+  --wb-divider: var(--theme-window-divider);
+  --wb-accent: var(--color-accent);
+  --wb-hover-bg: var(--theme-sidebar-hover);
+  --wb-active-bg: var(--theme-sidebar-pressed);
+  --wb-panel-bg: var(--color-bg);
+  --wb-panel-border: var(--color-code-border);
+  --wb-tree-fg: var(--color-text);
+  --wb-tree-dir-fg: var(--color-muted);
+  --wb-tree-icon: var(--color-muted);
+  --wb-tree-selected-bg: var(--theme-sidebar-selection);
+  --wb-tree-selected-fg: var(--theme-sidebar-current-ink);
+}
+
+/* Preserve Typora's callout geometry and carry the Merino colors into export. */
+:is(.ty-document, .typora-export-content) .md-alert-note {
+  --merino-alert-ink: var(--theme-alert-note);
+  background-color: var(--theme-alert-note-bg);
+}
+
+:is(.ty-document, .typora-export-content) .md-alert-tip {
+  --merino-alert-ink: var(--theme-alert-tip);
+  background-color: var(--theme-alert-tip-bg);
+}
+
+:is(.ty-document, .typora-export-content) .md-alert-important {
+  --merino-alert-ink: var(--theme-alert-important);
+  background-color: var(--theme-alert-important-bg);
+}
+
+:is(.ty-document, .typora-export-content) .md-alert-warning {
+  --merino-alert-ink: var(--theme-alert-warning);
+  background-color: var(--theme-alert-warning-bg);
+}
+
+:is(.ty-document, .typora-export-content) .md-alert-caution {
+  --merino-alert-ink: var(--theme-alert-caution);
+  background-color: var(--theme-alert-caution-bg);
+}
+
+:is(.ty-document, .typora-export-content) .md-alert {
+  border-inline-start-color: var(--merino-alert-ink, var(--color-alert-note));
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--merino-alert-ink, var(--color-alert-note)) 12%, transparent);
+}
+:is(.ty-document, .typora-export-content) .md-alert :is(.md-alert-title, .md-alert-text) {
+  color: var(--merino-alert-ink, var(--color-alert-note));
+}
+
+/* The beta5 exporter omits data-text on the icon container. Use its label. */
+.typora-export-content .md-alert-title:has(.md-alert-text-container:not([data-text]))::after {
+  content: attr(aria-label);
+  margin-inline-start: 0.45em;
+}
+.typora-export-content .md-alert-text-container:not([data-text])::after {
+  content: none;
+}
+
+/* A right-aligned data cell opts its values into the numeric style. */
+:is(.ty-document, .typora-export-content) td:is([align="right"], [style*="text-align: right"]) {
+  font-family: var(--font-mono, var(--theme-mono-font));
+  font-variant-numeric: tabular-nums;
+}
+:is(.ty-document, .typora-export-content) a {
+  text-decoration-color: color-mix(in srgb, currentColor 68%, transparent);
+  text-underline-offset: 0.18em;
+}
+
+:is(.ty-document, .typora-export-content) a:hover {
+  text-decoration-color: currentColor;
+}
+
+</style><style>
+html { line-break: strict; }
+.typora-export-content { width: min(var(--ty-content-width), calc(100% - 64px)); }
+.ty-document p { line-height: var(--ty-line-height, 1.8); }
+.ty-document .md-list-task { list-style: none; padding-inline-start: 1em; }
+.ty-document .md-task-list-item { display: flex; align-items: baseline; gap: .55em; }
+.ty-document .md-task-list-control { accent-color: var(--color-accent); }
+.ty-document .md-task-list-item > .md-p { margin: 0; }
+.ty-document .md-table-scroll { overflow-x: auto; }
+.ty-document .md-table-grid { min-inline-size: 100%; }
+.ty-document .md-table-grid td { overflow-wrap: normal; }
+.ty-document .md-table-grid tr:nth-child(even) > td { background: transparent; }
+.ty-document .md-table-grid tr:nth-child(odd) > td { background: var(--ty-table-stripe); }
+.ty-document td:not(:last-child) { white-space: nowrap; }
+.ty-document pre { overflow-wrap: anywhere; }
+.ty-document ::selection { background: var(--color-selection-bg); color: inherit; }
+@media (max-width: 630px) {
+  .typora-export-content { width: calc(100% - 36px); padding-top: 26px; }
+}
+@page { size: A4; margin: 16mm 18mm; }
+@media print {
+  :root { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .typora-export-content { width: auto; }
+  .ty-document .md-heading { break-after: avoid-page; }
+  .ty-document .md-alert, .ty-document .md-diagram-export, .ty-document .math-display,
+  .ty-document tr { break-inside: avoid-page; }
+  .ty-document pre, .ty-document .md-table-scroll { overflow: visible; }
+  .ty-document td:not(:last-child) { white-space: normal; }
+}</style>
+
+</head>
+<body class="typora-export typora-export--styled">
+
+<main class="typora-export-content ty-document"><h1 id="潮汐观测手记" class="md-block md-heading md-h1" dir="ltr"><span class="md-plain">潮汐观测手记</span></h1><p class="md-block md-p" dir="ltr">A restrained, high-clarity light &amp; dark Typora theme crafted for long-form prose and technical writing — layered cool-slate surfaces, hairline geometry, and a single cobalt-blue accent.</p><p class="md-block md-p" dir="ltr"><span class="md-plain">这份记录用来检查长文、表格和代码在不同光线下的可读性。观测窗口为 </span><strong class="md-strong"><span class="md-plain">06:45–08:30</span></strong><span class="md-plain">，以旧码头的固定刻度为基准。原始数据由 </span><code class="md-code"><span class="md-code-content">readGauge()</span></code><span class="md-plain"> 读入，可在</span><a class="md-link" href="#记录附注"><span class="md-plain">记录附注</span></a><span class="md-plain">里查到异常值的处理方式。</span></p><blockquote class="md-block md-blockquote" dir="ltr"><p class="md-block md-p" dir="ltr">水面平静时，每十分钟记一次读数。风浪盖过刻度线时，先记下现场状态，等下一次观测再补值。</p></blockquote><h2 id="观测结果" class="md-block md-heading md-h2" dir="ltr"><span class="md-plain">观测结果</span></h2><div class="md-block md-table" dir="ltr"><div class="md-table-scroll"><table class="md-table-grid"><tbody><tr><th style="text-align: left">位置</th><th style="text-align: right">水位</th><th style="text-align: left">状态</th></tr><tr><td style="text-align: left">旧码头 · 北侧</td><td style="text-align: right">2.31 m</td><td style="text-align: left">已核对</td></tr><tr><td style="text-align: left">防波堤 · 中段</td><td style="text-align: right">2.28 m</td><td style="text-align: left">待复核</td></tr><tr><td style="text-align: left">河口 · 东岸</td><td style="text-align: right">2.42 m</td><td style="text-align: left">已核对</td></tr><tr><td style="text-align: left">浮标 · 外海</td><td style="text-align: right">2.35 m</td><td style="text-align: left">已复核</td></tr></tbody></table></div></div><h3 id="本轮任务" class="md-block md-heading md-h3" dir="ltr"><span class="md-plain">本轮任务</span></h3><ul class="md-block md-list md-list-task md-list-tight" dir="ltr"><li class="md-block md-list-item md-task-list-item" dir="ltr"><input type="checkbox" class="md-task-list-control" checked="checked"><p class="md-block md-p" dir="ltr">核对设备时钟与本地时间。</p></li><li class="md-block md-list-item md-task-list-item" dir="ltr"><input type="checkbox" class="md-task-list-control"><p class="md-block md-p" dir="ltr">回看防波堤中段的两段录像。</p></li></ul><ol class="md-block md-list md-list-ol md-list-tight" style="--md-list-marker-digits: 1" dir="ltr"><li class="md-block md-list-item" dir="ltr"><p class="md-block md-p" dir="ltr">保留原始读数。</p></li><li class="md-block md-list-item" dir="ltr"><p class="md-block md-p" dir="ltr">记录现场条件。</p><ul class="md-block md-list md-list-ul md-list-tight" dir="ltr"><li class="md-block md-list-item" dir="ltr"><p class="md-block md-p" dir="ltr">风速超过阈值时，写明观测盲区。</p></li><li class="md-block md-list-item" dir="ltr"><p class="md-block md-p" dir="ltr">照片以地点和时刻命名。</p></li></ul></li></ol><div class="md-block md-alert md-alert-note" aria-label="Note callout" dir="ltr"><div class="md-alert-title md-alert-text md-alert-text-note" aria-label="说明"><span class="md-alert-text-container" aria-hidden="true"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></span></div><p class="md-block md-p" dir="ltr">表中保留两位小数。计算时使用原始读数。</p></div><div class="md-block md-alert md-alert-tip" aria-label="Tip callout" dir="ltr"><div class="md-alert-title md-alert-text md-alert-text-tip" aria-label="提示"><span class="md-alert-text-container" aria-hidden="true"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true"><path d="M8 1.5c-2.363 0-4 1.69-4 3.75 0 .984.424 1.625.984 2.304l.214.253c.223.264.47.556.673.848.284.411.537.896.621 1.49a.75.75 0 0 1-1.484.211c-.04-.282-.163-.547-.37-.847a8.456 8.456 0 0 0-.542-.68c-.084-.1-.173-.205-.268-.32C3.201 7.75 2.5 6.766 2.5 5.25 2.5 2.31 4.863 0 8 0s5.5 2.31 5.5 5.25c0 1.516-.701 2.5-1.328 3.259-.095.115-.184.22-.268.319-.207.245-.383.453-.541.681-.208.3-.33.565-.37.847a.751.751 0 0 1-1.485-.212c.084-.593.337-1.078.621-1.489.203-.292.45-.584.673-.848.075-.088.147-.173.213-.253.561-.679.985-1.32.985-2.304 0-2.06-1.637-3.75-4-3.75ZM5.75 12h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM6 15.25a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path></svg></span></div><p class="md-block md-p" dir="ltr">将同时刻的潮位和气压放在一起比较，更容易发现传感器偏差。</p></div><h2 id="读数整理" class="md-block md-heading md-h2" dir="ltr"><span class="md-plain">读数整理</span></h2><pre class="md-block md-fences md-code--nowrap" dir="ltr"><div class="md-code-content"><code class="ty-inlines md-code-inner language-ts"><div class="ty-line"><span class="md-hl" style="--shiki-light:#CF222E;--shiki-dark:#FF7B72;">type</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#0969DA;--shiki-dark:#58A6FF;">Reading</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">=</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> { station</span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">:</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#0969DA;--shiki-dark:#58A6FF;">string</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">; meters</span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">:</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#0969DA;--shiki-dark:#58A6FF;">number</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> };</span></div><div class="ty-line">
+</div><div class="ty-line"><span class="md-hl" style="--shiki-light:#CF222E;--shiki-dark:#FF7B72;">const</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> minimum </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">=</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#9D5C00;--shiki-dark:#D29922;">0.5</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">;</span></div><div class="ty-line"><span class="md-hl" style="--shiki-light:#CF222E;--shiki-dark:#FF7B72;">const</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> readings</span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">:</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#0969DA;--shiki-dark:#58A6FF;">Reading</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">[] </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">=</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> [{ </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">station:</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#116329;--shiki-dark:#3FB950;">"旧码头"</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">, </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">meters:</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#9D5C00;--shiki-dark:#D29922;">2.31</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> }];</span></div><div class="ty-line">
+</div><div class="ty-line"><span class="md-hl" style="--shiki-light:#57606A;--shiki-light-font-style:italic;--shiki-dark:#B1BAC4;--shiki-dark-font-style:italic;">// Drop readings below the sensor's calibrated range.</span></div><div class="ty-line"><span class="md-hl" style="--shiki-light:#CF222E;--shiki-dark:#FF7B72;">const</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> valid </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">=</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> readings.</span><span class="md-hl" style="--shiki-light:#8250DF;--shiki-dark:#BC8CFF;">filter</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">(({ meters }) </span><span class="md-hl" style="--shiki-light:#CF222E;--shiki-dark:#FF7B72;">=&gt;</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> meters </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">&gt;=</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> minimum);</span></div><div class="ty-line"><span class="md-hl" style="--shiki-light:#CF222E;--shiki-dark:#FF7B72;">const</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> recordId </span><span class="md-hl" style="--shiki-light:#1B7C83;--shiki-dark:#39C5CF;">=</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;"> </span><span class="md-hl" style="--shiki-light:#116329;--shiki-dark:#3FB950;">"north-pier-2026-07-15-0645__east-estuary-2026-07-15-0830__calibration-check__station-temperature-wind-pressure-reference__END-OF-READING"</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">;</span></div><div class="ty-line"><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">console.</span><span class="md-hl" style="--shiki-light:#8250DF;--shiki-dark:#BC8CFF;">info</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">(</span><span class="md-hl" style="--shiki-light:#116329;--shiki-dark:#3FB950;">"有效读数"</span><span class="md-hl" style="--shiki-light:#1F2328;--shiki-dark:#E6EDF3;">, valid.length);</span></div></code></div></pre><p class="md-block md-p" dir="ltr"><code class="md-code"><span class="md-code-content">minimum</span></code><span class="md-plain"> 是设备的校准下限。导出的记录仍保留 </span><em class="md-em"><span class="md-plain">原始顺序</span></em><span class="md-plain">，并单独标出 </span><del class="md-del"><span class="md-plain">作废值</span></del><span class="md-plain"> 及其原因。</span></p><div class="md-block md-alert md-alert-important" aria-label="Important callout" dir="ltr"><div class="md-alert-title md-alert-text md-alert-text-important" aria-label="重要"><span class="md-alert-text-container" aria-hidden="true"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true"><path d="M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg></span></div><p class="md-block md-p" dir="ltr">只有人工复核过的读数会进入月度汇总。</p></div><div class="md-block md-alert md-alert-warning" aria-label="Warning callout" dir="ltr"><div class="md-alert-title md-alert-text md-alert-text-warning" aria-label="警告"><span class="md-alert-text-container" aria-hidden="true"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true"><path d="M6.457 1.047c.659-1.234 2.427-1.234 3.086 0l6.082 11.378A1.75 1.75 0 0 1 14.082 15H1.918a1.75 1.75 0 0 1-1.543-2.575Zm1.763.707a.25.25 0 0 0-.44 0L1.698 13.132a.25.25 0 0 0 .22.368h12.164a.25.25 0 0 0 .22-.368Zm.53 3.996v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 11a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"></path></svg></span></div><p class="md-block md-p" dir="ltr">设备换电后重新对时，避免时间戳偏移。</p></div><div class="md-block md-alert md-alert-caution" aria-label="Caution callout" dir="ltr"><div class="md-alert-title md-alert-text md-alert-text-caution" aria-label="注意"><span class="md-alert-text-container" aria-hidden="true"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true"><path d="M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path></svg></span></div><p class="md-block md-p" dir="ltr">用自己的副本练习。保留原始观测表，以便追溯修改。</p></div><h2 id="计算与复核流程" class="md-block md-heading md-h2" dir="ltr"><span class="md-plain">计算与复核流程</span></h2><p class="md-block md-p" dir="ltr"><span class="md-plain">将每次读数 </span><span class="math math-inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.357ex;" xmlns="http://www.w3.org/2000/svg" width="2.043ex" height="1.927ex" role="img" focusable="false" viewBox="0 -694 903 851.8" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><path id="MJX-1-TEX-I-210E" d="M414-10C455-10 480 8 500 33C521 56 541 94 551 130C553 137 555 142 555 145C555 154 549 153 535 153C517 153 517 153 513 138C494 70 459 26 422 26C407 26 403 32 402 50C402 68 405 80 420 121C449 201 468 260 475 298C477 308 478 323 478 336C478 407 428 442 357 442C299 442 260 418 227 388C222 383 220 381 220 383C220 384 237 452 258 534C290 658 294 680 294 685C294 691 288 694 282 694C280 694 139 683 137 683C129 683 127 676 124 664C119 642 121 644 128 637L149 637C171 636 183 634 189 632C194 629 195 625 195 616L121 320C60 78 48 30 48 16C48-1 69-11 83-11C103-11 120 1 127 16C129 21 138 53 164 158L198 293L205 306C240 362 276 392 323 402C331 404 337 404 349 404C386 404 398 383 398 345C398 332 397 317 395 307C387 265 363 190 335 118C329 101 325 87 325 74C325 24 363-10 414-10Z"></path><path id="MJX-1-TEX-I-1D456" d="M184 600C184 574 202 557 226 557C259 557 290 590 290 619C290 644 271 661 247 661C214 661 184 631 184 600M161-11C231-11 278 66 299 130C301 136 302 140 302 143C302 153 297 153 282 153C264 153 264 153 260 137C244 83 220 46 191 32C184 28 173 26 166 26C153 26 149 36 149 51C149 60 151 70 154 83C155 86 244 323 245 327C248 337 250 347 250 357C250 410 210 442 158 442C135 442 117 434 100 421C68 399 40 353 24 301C22 294 21 290 21 287C21 283 25 280 27 278L41 278C60 278 57 278 61 287C71 327 88 360 108 381C123 397 137 404 154 404L156 404C169 404 173 395 173 380C173 370 172 357 168 344C167 340 77 101 76 97C74 91 74 83 74 74C74 22 109-11 161-11Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g><g><g><use xlink:href="#MJX-1-TEX-I-210E"></use></g><g transform="translate(609,-150) scale(0.707)"><use xlink:href="#MJX-1-TEX-I-1D456"></use></g></g></g></g></svg></mjx-container></span><span class="md-plain"> 换算为米，再计算 </span><span class="math math-inline"><mjx-container class="MathJax" jax="SVG" overflow="overflow"><svg style="vertical-align: -0.025ex;" xmlns="http://www.w3.org/2000/svg" width="1.357ex" height="1.025ex" role="img" focusable="false" viewBox="0 -442 600 453" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><path id="MJX-2-TEX-I-1D45B" d="M108-11C125-11 143-1 151 16C154 22 161 46 189 157L222 291L229 303C263 361 301 392 348 402C356 404 362 404 374 404C411 404 423 383 423 345C423 332 422 317 420 307C412 265 394 208 364 129C352 97 350 96 350 73C350 51 362 28 374 14C390 0 411-10 439-10C458-10 466-9 482-1C527 24 559 70 576 130C578 137 580 142 580 145C580 154 574 153 560 153C544 153 542 152 540 145C526 93 494 26 444 26C430 26 427 35 427 52C427 70 430 83 445 123C474 200 493 260 500 298C502 308 503 323 503 336C503 407 453 442 382 442C318 442 278 414 243 378L232 367C231 367 231 368 231 369C231 372 224 390 220 397C205 423 176 442 135 442C128 442 122 441 118 440C69 429 41 367 26 308C23 298 21 288 21 287C21 284 25 280 27 278L41 278C56 278 58 279 60 284C60 285 63 295 66 305C72 329 81 356 87 368C98 390 109 405 129 405C147 405 153 388 153 366C153 358 153 348 152 343C146 308 74 40 74 17C74-1 91-11 108-11Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g><g><use xlink:href="#MJX-2-TEX-I-1D45B"></use></g></g></g></svg></mjx-container></span><span class="md-plain"> 次读数的平均值。潮位记录附上时间窗口、风速以及设备编号，复核时可以对照同一时段的原始读数。</span></p><div class="math math-display"><mjx-container class="MathJax" jax="SVG" overflow="overflow" display="true"><svg style="vertical-align: -2.705ex;" xmlns="http://www.w3.org/2000/svg" width="35.865ex" height="6.24ex" role="img" focusable="false" viewBox="0 -1562.5 15852.2 2758.3" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><path id="MJX-3-TEX-I-210E" d="M414-10C455-10 480 8 500 33C521 56 541 94 551 130C553 137 555 142 555 145C555 154 549 153 535 153C517 153 517 153 513 138C494 70 459 26 422 26C407 26 403 32 402 50C402 68 405 80 420 121C449 201 468 260 475 298C477 308 478 323 478 336C478 407 428 442 357 442C299 442 260 418 227 388C222 383 220 381 220 383C220 384 237 452 258 534C290 658 294 680 294 685C294 691 288 694 282 694C280 694 139 683 137 683C129 683 127 676 124 664C119 642 121 644 128 637L149 637C171 636 183 634 189 632C194 629 195 625 195 616L121 320C60 78 48 30 48 16C48-1 69-11 83-11C103-11 120 1 127 16C129 21 138 53 164 158L198 293L205 306C240 362 276 392 323 402C331 404 337 404 349 404C386 404 398 383 398 345C398 332 397 317 395 307C387 265 363 190 335 118C329 101 325 87 325 74C325 24 363-10 414-10Z"></path><path id="MJX-3-TEX-N-AF" d="M69 544L430 544L430 590L69 590Z"></path><path id="MJX-3-TEX-N-3D" d="M56 347C56 335 62 330 72 327L390 327L708 328C715 332 722 336 722 347C722 358 715 363 707 367L70 367C62 363 56 358 56 347M56 153C56 142 62 137 70 133L707 133C715 137 722 142 722 153C722 165 714 168 708 173L72 173C62 170 56 165 56 153Z"></path><path id="MJX-3-TEX-N-31" d="M416 0L427 0L427 46L401 46L368 46C338 46 317 47 303 61L302 361L302 660C296 665 298 666 285 666C276 666 275 666 273 663C268 658 251 645 242 640C205 617 158 604 102 602L83 602L83 556L102 556C140 557 176 564 205 575C209 577 212 578 213 578L213 61C206 56 201 50 189 49C178 47 143 46 114 46L88 46L88 0L100 0C117 3 225 3 257 3C289 3 399 3 416 0Z"></path><path id="MJX-3-TEX-I-1D45B" d="M108-11C125-11 143-1 151 16C154 22 161 46 189 157L222 291L229 303C263 361 301 392 348 402C356 404 362 404 374 404C411 404 423 383 423 345C423 332 422 317 420 307C412 265 394 208 364 129C352 97 350 96 350 73C350 51 362 28 374 14C390 0 411-10 439-10C458-10 466-9 482-1C527 24 559 70 576 130C578 137 580 142 580 145C580 154 574 153 560 153C544 153 542 152 540 145C526 93 494 26 444 26C430 26 427 35 427 52C427 70 430 83 445 123C474 200 493 260 500 298C502 308 503 323 503 336C503 407 453 442 382 442C318 442 278 414 243 378L232 367C231 367 231 368 231 369C231 372 224 390 220 397C205 423 176 442 135 442C128 442 122 441 118 440C69 429 41 367 26 308C23 298 21 288 21 287C21 284 25 280 27 278L41 278C56 278 58 279 60 284C60 285 63 295 66 305C72 329 81 356 87 368C98 390 109 405 129 405C147 405 153 388 153 366C153 358 153 348 152 343C146 308 74 40 74 17C74-1 91-11 108-11Z"></path><path id="MJX-3-TEX-LO-2211" d="M60 948C55 945 55 942 55 924L56 909L322 544C468 344 589 179 590 177C592 174 57-433 57-433C56-435 55-438 55-439C55-442 58-447 61-448C64-450 129-450 666-450L1267-449L1325-294C1360-199 1382-138 1388-124L1348-124C1337-149 1325-173 1307-196C1251-262 1174-306 1077-330C1019-344 963-350 866-355C849-356 597-357 407-357C290-357 196-357 196-356L460-56C604 109 723 245 724 246C725 249 725 250 724 252C723 255 621 396 259 891L251 902L543 902C827 901 845 901 895 898C1036 889 1132 865 1211 817C1240 800 1262 783 1285 761C1309 736 1327 711 1341 683L1348 669L1388 669C1382 680 1360 734 1325 815L1267 950L665 950C78 950 63 950 60 948Z"></path><path id="MJX-3-TEX-I-1D456" d="M184 600C184 574 202 557 226 557C259 557 290 590 290 619C290 644 271 661 247 661C214 661 184 631 184 600M161-11C231-11 278 66 299 130C301 136 302 140 302 143C302 153 297 153 282 153C264 153 264 153 260 137C244 83 220 46 191 32C184 28 173 26 166 26C153 26 149 36 149 51C149 60 151 70 154 83C155 86 244 323 245 327C248 337 250 347 250 357C250 410 210 442 158 442C135 442 117 434 100 421C68 399 40 353 24 301C22 294 21 290 21 287C21 283 25 280 27 278L41 278C60 278 57 278 61 287C71 327 88 360 108 381C123 397 137 404 154 404L156 404C169 404 173 395 173 380C173 370 172 357 168 344C167 340 77 101 76 97C74 91 74 83 74 74C74 22 109-11 161-11Z"></path><path id="MJX-3-TEX-N-2C" d="M78 60C78 26 105 0 140 0C149 0 158 2 167 6C170 8 172 9 173 9L173-3C169-62 147-114 105-157C97-165 95-169 95-172C95-177 112-194 117-194C121-194 126-189 135-180C175-137 199-86 208-27C209-19 210-5 210 8C210 66 191 121 137 121C102 121 78 93 78 60Z"></path><path id="MJX-3-TEX-N-394" d="M51 0L781 0C783 1 786 4 786 7C786 9 448 704 444 709C440 715 436 716 416 716L407 716C396 716 391 715 388 709C384 704 46 9 46 7C46 4 49 1 51 0M507 344C575 205 630 92 630 91L383 91L137 92L384 596Z"></path><path id="MJX-3-TEX-N-6D" d="M188 60C188 62 187 114 187 168C187 222 188 276 188 282C192 318 205 346 229 370C251 392 269 404 308 404C352 404 369 384 378 343C379 334 379 322 380 200C380 126 380 64 379 62C379 47 351 46 326 46L318 46L302 46L302 0L310 0C323 3 399 3 422 3C445 3 521 3 534 0L542 0L542 46L526 46L512 46C488 46 472 47 465 60C465 62 464 114 464 168C464 222 465 276 465 282C469 318 482 346 506 370C528 392 546 404 585 404C629 404 646 384 655 343C656 334 656 322 657 200C657 126 657 64 656 62C656 47 628 46 603 46L595 46L579 46L579 0L587 0C600 3 676 3 699 3C722 3 798 3 811 0L819 0L819 46L803 46C783 46 761 48 754 49C749 51 744 56 742 60C741 62 741 103 741 190C741 271 741 322 740 329C732 406 687 442 603 442C554 442 515 423 484 394C473 383 465 371 457 361L455 366C440 415 397 440 336 442C260 442 216 412 183 365L182 364C181 364 181 371 181 402L181 442L178 442C176 442 142 439 102 436C61 434 28 431 27 431C25 431 25 429 25 408L25 385L43 385C87 383 98 377 102 351C102 346 103 274 103 203C103 132 102 62 102 60C95 47 79 46 55 46L41 46L25 46L25 0L33 0C46 3 122 3 145 3C168 3 244 3 257 0L265 0L265 46L249 46L235 46C211 46 195 47 188 60Z"></path><path id="MJX-3-TEX-N-61" d="M116 305C148 305 170 330 170 359C170 375 160 395 148 403C148 408 203 411 215 411C265 411 299 383 312 340C317 327 318 315 318 290L318 268L304 268C232 264 178 253 130 231C105 220 90 210 73 193C52 172 34 144 34 107C34 94 37 81 42 69C61 20 122-11 190-11C233-11 272 3 304 30C312 37 322 51 329 58L329 54C338 22 365-6 400-6C445-6 479 23 490 59C492 66 492 68 493 106L493 145L453 145L453 109C453 70 452 64 447 54C443 45 436 40 428 40C420 40 412 45 408 54C402 66 402 63 402 194C402 324 402 322 396 340C376 404 307 448 218 448C144 448 88 427 71 391C66 380 63 369 63 359C63 330 84 305 116 305M318 175C317 119 317 116 315 109C304 65 264 26 209 26C162 26 126 61 126 106C126 122 130 138 137 151C162 198 222 226 312 232C314 233 317 233 317 233C318 233 318 207 318 175Z"></path><path id="MJX-3-TEX-N-78" d="M201 0L208 0L208 23C208 45 208 46 206 46C192 46 181 59 181 73C181 78 182 83 185 88C188 93 248 174 250 175L291 120C318 83 331 64 331 63C331 55 313 46 298 46L295 46L295 0L304 0C316 2 392 3 414 3C434 3 500 3 510 0L516 0L516 46L499 46C463 46 440 46 425 61C422 64 392 105 358 151L296 236L312 257C320 268 338 291 350 308C381 348 390 358 411 368C430 378 465 385 492 385L499 385L499 431L493 431C484 428 426 428 408 428C389 428 318 429 309 431L302 431L302 385L307 385C309 384 314 383 317 381C325 376 329 367 329 358C329 353 328 347 325 342C324 339 311 322 297 304L272 270C261 281 201 365 201 369C201 379 221 383 237 385L237 431L229 431C223 429 196 429 170 429L126 429C85 429 41 430 23 431L16 431L16 385L44 385C59 384 75 383 80 383C91 381 102 376 107 371C109 369 136 332 168 288L226 210L180 150C155 117 132 87 129 84C106 61 71 49 25 46L11 46L11 0L17 0C28 3 83 3 102 3C121 3 191 2 201 0Z"></path><path id="MJX-3-TEX-N-2212" d="M84 250C84 239 90 234 98 230L679 230C687 234 694 239 694 250C694 261 687 266 679 270L98 270C90 266 84 261 84 250Z"></path><path id="MJX-3-TEX-N-69" d="M131 669C96 669 69 648 69 609C69 582 80 567 96 558C106 551 115 549 129 549C142 549 151 551 161 558C177 567 188 582 188 609C188 646 163 666 131 669M247 0L255 0L255 46L232 46C194 47 192 49 185 62L185 442L182 442C180 442 146 439 106 436C66 434 33 431 32 431C30 431 30 429 30 408L30 385L41 385C71 385 93 383 100 365C104 355 104 353 104 205C104 107 104 62 103 60C101 56 96 51 91 49C84 48 62 46 42 46L26 46L26 0L34 0C46 2 121 3 143 3C164 3 236 3 247 0Z"></path><path id="MJX-3-TEX-N-6E" d="M188 60C188 62 187 114 187 168C187 222 188 276 188 282C192 318 205 346 229 370C251 392 269 404 308 404C352 404 369 384 378 343C379 334 379 322 380 200C380 126 380 64 379 62C379 47 351 46 326 46L318 46L302 46L302 0L310 0C323 3 399 3 422 3C445 3 521 3 534 0L542 0L542 46L526 46C506 46 484 48 477 49C472 51 467 56 465 60C464 62 464 103 464 190C464 271 464 322 463 329C455 402 414 439 336 442C260 442 216 412 183 365L182 364C181 364 181 371 181 402L181 442L178 442C176 442 142 439 102 436C61 434 28 431 27 431C25 431 25 429 25 408L25 385L43 385C87 383 98 377 102 351C102 346 103 274 103 203C103 132 102 62 102 60C95 47 79 46 55 46L41 46L25 46L25 0L33 0C46 3 122 3 145 3C168 3 244 3 257 0L265 0L265 46L249 46L235 46C211 46 195 47 188 60Z"></path></defs><g stroke="currentColor" fill="currentColor" stroke-width="0" transform="scale(1,-1)"><g><g><g><g><use xlink:href="#MJX-3-TEX-I-210E"></use></g><g transform="translate(213,255) translate(-250 0)"><use xlink:href="#MJX-3-TEX-N-AF"></use></g></g></g><g transform="translate(853.8,0)"><use xlink:href="#MJX-3-TEX-N-3D"></use></g><g transform="translate(1909.6,0)"><g transform="translate(270,676)"><use xlink:href="#MJX-3-TEX-N-31"></use></g><g transform="translate(220,-686)"><use xlink:href="#MJX-3-TEX-I-1D45B"></use></g><rect width="800" height="60" x="120" y="220"></rect></g><g transform="translate(3116.2,0)"><g><use xlink:href="#MJX-3-TEX-LO-2211"></use></g><g transform="translate(148.2,-1087.9) scale(0.707)"><g><use xlink:href="#MJX-3-TEX-I-1D456"></use></g><g transform="translate(345,0)"><use xlink:href="#MJX-3-TEX-N-3D"></use></g><g transform="translate(1123,0)"><use xlink:href="#MJX-3-TEX-N-31"></use></g></g><g transform="translate(509.9,1150) scale(0.707)"><g><use xlink:href="#MJX-3-TEX-I-1D45B"></use></g></g></g><g transform="translate(4726.9,0)"><g><use xlink:href="#MJX-3-TEX-I-210E"></use></g><g transform="translate(609,-150) scale(0.707)"><use xlink:href="#MJX-3-TEX-I-1D456"></use></g></g><g transform="translate(5629.8,0)"><use xlink:href="#MJX-3-TEX-N-2C"></use></g><g transform="translate(5907.8,0)"></g><g transform="translate(8074.5,0)"><use xlink:href="#MJX-3-TEX-N-394"></use></g><g transform="translate(8907.5,0)"><use xlink:href="#MJX-3-TEX-I-210E"></use></g><g transform="translate(9761.3,0)"><use xlink:href="#MJX-3-TEX-N-3D"></use></g><g transform="translate(10817.1,0)"><g><use xlink:href="#MJX-3-TEX-I-210E"></use></g><g transform="translate(609,-150) scale(0.707)"><g><use xlink:href="#MJX-3-TEX-N-6D"></use><use xlink:href="#MJX-3-TEX-N-61" transform="translate(833,0)"></use><use xlink:href="#MJX-3-TEX-N-78" transform="translate(1333,0)"></use></g></g></g><g transform="translate(13014.2,0)"><use xlink:href="#MJX-3-TEX-N-2212"></use></g><g transform="translate(14014.4,0)"><g><use xlink:href="#MJX-3-TEX-I-210E"></use></g><g transform="translate(609,-150) scale(0.707)"><g><use xlink:href="#MJX-3-TEX-N-6D"></use><use xlink:href="#MJX-3-TEX-N-69" transform="translate(833,0)"></use><use xlink:href="#MJX-3-TEX-N-6E" transform="translate(1111,0)"></use></g></g></g></g></g></svg></mjx-container></div><figure class="md-diagram-export md-diagram-export--mermaid"><svg xmlns="http://www.w3.org/2000/svg" class="pele pele-flowchart md-diagram-svg" viewBox="0 0 890 124" width="890" height="124" style="--pele-bg: var(--color-bg); --pele-fg: var(--color-text); --pele-line: var(--color-text); --pele-muted: var(--color-muted); --pele-surface: var(--color-muted-bg); --pele-surface-alt: var(--color-inline-code-bg); --pele-border: var(--color-code-border); max-width: 100%; height: auto; --_bg: var(--pele-bg,#fff); --_fg: var(--pele-fg,#1f1f1f); --_m: var(--pele-muted,#6e6e6e); --_l: var(--pele-line,#1f1f1f); --_s: var(--pele-surface,#f3f3f3); --_a: var(--pele-surface-alt,#e6e6e6); --_b: var(--pele-border,#8a8a8a); --_c: var(--pele-accent,#5b7bd5); color: var(--_fg); --_r: var(--pele-radius,4px); --_fm: var(--pele-font-mono,monospace); font-style: normal; font-variant: normal; font-size-adjust: none; font-language-override: normal; font-kerning: auto; font-optical-sizing: auto; font-feature-settings: normal; font-variation-settings: normal; font-weight: normal; font-stretch: normal; font-size: 16px; line-height: normal; letter-spacing: normal; word-spacing: normal; text-transform: none; direction: ltr; font-family: var(--pele-font,sans-serif); --pele-accent: var(--color-link);" fill="var(--_fg)" role="graphics-document document" aria-roledescription="flowchart"><g class="pele-edges" fill="none" stroke="var(--_l)" stroke-linecap="round"><g class="pele-edge"><path d="M120.8,59L161.8,59"></path><path class="pele-marker" d="M168.8,59L160.8,62.36L160.8,55.64Z" fill="var(--_l)" stroke="none"></path></g><g class="pele-edge"><path d="M319.2,51C364,51 364,26.75 408.8,26.75L560,26.75C577.5,26.75 577.5,51 595,51L601,51"></path><path class="pele-marker" d="M608,51L600,54.36L600,47.64Z" fill="var(--_l)" stroke="none"></path></g><g class="pele-edge"><path d="M319.2,67C335.85,67 335.85,91.25 352.5,91.25L401.8,91.25"></path><path class="pele-marker" d="M408.8,91.25L400.8,94.61L400.8,87.89Z" fill="var(--_l)" stroke="none"></path></g><g class="pele-edge"><path d="M560,91.25C577.5,91.25 577.5,67 595,67L601,67"></path><path class="pele-marker" d="M608,67L600,70.36L600,63.64Z" fill="var(--_l)" stroke="none"></path></g><g class="pele-edge"><path d="M720.8,59L761.8,59"></path><path class="pele-marker" d="M768.8,59L760.8,62.36L760.8,55.64Z" fill="var(--_l)" stroke="none"></path></g></g><g class="pele-edge-labels" font-size="14"><g class="pele-edge-label"><rect x="472" y="16.25" width="24.8" height="21" rx="3" fill="var(--_bg)"></rect><text x="484.4" y="31.65" text-anchor="middle">是</text></g><g class="pele-edge-label"><rect x="354.5" y="80.75" width="24.8" height="21" rx="3" fill="var(--_bg)"></rect><text x="366.9" y="96.15" text-anchor="middle">否</text></g></g><g class="pele-nodes"><g class="pele-node pele-shape-rect" transform="translate(64.4,59)"><rect x="-56.4" y="-24" width="112.8" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"></rect><text class="pele-label" x="0" y="5.6" text-anchor="middle">现场记录</text></g><g class="pele-node pele-shape-diam" transform="translate(250.4,59)"><polygon points="0,-51 81.6,0 0,51 -81.6,0" fill="var(--_s)" stroke="var(--_b)"></polygon><text class="pele-label" x="0" y="5.6" text-anchor="middle">数据齐全？</text></g><g class="pele-node pele-shape-rect" transform="translate(664.4,59)"><rect x="-56.4" y="-24" width="112.8" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"></rect><text class="pele-label" x="0" y="5.6" text-anchor="middle">交叉复核</text></g><g class="pele-node pele-shape-rect" transform="translate(484.4,91.25)"><rect x="-75.6" y="-24" width="151.2" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"></rect><text class="pele-label" x="0" y="5.6" text-anchor="middle">补记现场条件</text></g><g class="pele-node pele-shape-rect" transform="translate(825.2,59)"><rect x="-56.4" y="-24" width="112.8" height="48" fill="var(--_s)" stroke="var(--_b)" style="rx:var(--_r)"></rect><text class="pele-label" x="0" y="5.6" text-anchor="middle">保存读数</text></g></g></svg></figure><h3 id="跨站复核记录" class="md-block md-heading md-h3" dir="ltr"><span class="md-plain">跨站复核记录</span></h3><div class="md-block md-table" dir="ltr"><div class="md-table-scroll"><table class="md-table-grid"><tbody><tr><th style="text-align: left">站点</th><th style="text-align: left">起测与止测</th><th style="text-align: right">原始潮位</th><th style="text-align: right">修正潮位</th><th style="text-align: right">风速</th><th style="text-align: right">气压</th><th style="text-align: left">复核人</th><th style="text-align: left">备注</th></tr><tr><td style="text-align: left">旧码头北侧</td><td style="text-align: left">06:45–08:30</td><td style="text-align: right">2.313 m</td><td style="text-align: right">2.31 m</td><td style="text-align: right">3.8 m/s</td><td style="text-align: right">1012 hPa</td><td style="text-align: left">林雨</td><td style="text-align: left">刻度清楚</td></tr><tr><td style="text-align: left">防波堤中段</td><td style="text-align: left">06:50–08:35</td><td style="text-align: right">2.284 m</td><td style="text-align: right">2.28 m</td><td style="text-align: right">5.4 m/s</td><td style="text-align: right">1011 hPa</td><td style="text-align: left">周宁</td><td style="text-align: left">两段录像待核对</td></tr><tr><td style="text-align: left">河口东岸</td><td style="text-align: left">06:55–08:40</td><td style="text-align: right">2.422 m</td><td style="text-align: right">2.42 m</td><td style="text-align: right">4.1 m/s</td><td style="text-align: right">1012 hPa</td><td style="text-align: left">沈川</td><td style="text-align: left">有短时涌浪</td></tr><tr><td style="text-align: left">外海浮标</td><td style="text-align: left">07:00–08:45</td><td style="text-align: right">2.354 m</td><td style="text-align: right">2.35 m</td><td style="text-align: right">6.3 m/s</td><td style="text-align: right">1010 hPa</td><td style="text-align: left">陈禾</td><td style="text-align: left">复核完毕</td></tr></tbody></table></div></div><p class="md-block md-p" dir="ltr">清晨从北岸出发时，旧码头外侧还浮着一条窄窄的雾带。我们按 06:45、06:55、07:05 的顺序记下潮位，把每次停顿当天的风向、刻度是否被浪遮住、照片与读数的对应关系一起写进记录。返程经过河口时，东岸的风向又换了一次。即使两站水位只相差 0.11 m，也要等复核人核对时间戳以后再合并。</p><p class="md-block md-p" dir="ltr">北岸观测结束后，我们在纸本上保留了保留位数之前的记录。表里的 2.31 m 对应 2.313 m，气压单位统一写作 hPa。把这组数值交给后续脚本时，日期和时刻使用 ISO 8601，位置名沿用现场编号。若同一条记录经过不同的人复核，每个人应独立填写备注，以便之后查到做决定时看到的现场条件。</p><p class="md-block md-p" dir="ltr">这次河口东岸有两段短时涌浪，水线落下比原先预计的慢。看护设备的人在相邻的三次读数之间都等了几分钟，防止误把飞溅留下的水迹当作实际水线。整理文档时保留了这段说明，也留下了一条链接指向附注。日后再遇到同样的情况，可以并排查看两天的记录，按同一套步骤重做复核。</p><div class="md-block md-hr" tabindex="-1"><hr></div><h3 id="记录附注" class="md-block md-heading md-h3" dir="ltr"><span class="md-plain">记录附注</span></h3><h4 id="现场标记" class="md-block md-heading md-h4" dir="ltr"><span class="md-plain">现场标记</span></h4><p class="md-block md-p" dir="ltr">用地点、时间、记录人三项标识每一笔观测。</p><h5 id="异常值" class="md-block md-heading md-h5" dir="ltr"><span class="md-plain">异常值</span></h5><p class="md-block md-p" dir="ltr"><span class="md-plain">保留读数并写明判断依据。若开启高亮语法，可选中这里的 </span><mark class="md-highlight"><span class="md-plain">校验窗口</span></mark><span class="md-plain"> 比较标记与选区。</span></p><h6 id="导出约定" class="md-block md-heading md-h6" dir="ltr"><span class="md-plain">导出约定</span></h6><p class="md-block md-p" dir="ltr"><span class="md-plain">用 </span><code class="md-code"><span class="md-code-content">CSV</span></code><span class="md-plain"> 保存数据，用 Markdown 保存说明。</span></p><p class="md-block md-p" dir="ltr">结束标记：归档完成。</p></main>
+
+
+</body></html>

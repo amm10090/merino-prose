@@ -1,0 +1,9 @@
+# Local test apps, profiles, caches and reports with machine-specific details
+.merino-local-check/
+__pycache__/
+.DS_Store
+
+# Local rollback and PDF verification artifacts
+/dist/*.typora-theme
+!/dist/local-preview.merino-1.3.0.typora-theme
+/previews/*.pdf

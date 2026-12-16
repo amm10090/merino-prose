@@ -1,0 +1,10 @@
+{
+  "id": "local-preview.merino",
+  "name": "Merino Prose",
+  "version": "1.3.0",
+  "description": "A restrained, high-clarity light & dark Typora theme crafted for long-form prose and technical writing — layered cool-slate surfaces, hairline geometry, and a single cobalt-blue accent.",
+  "tags": ["Theme"],
+  "contributes": {
+    "themes": ["themes/merino"]
+  }
+}
