@@ -46,4 +46,4 @@ Installing the package also updates an existing Merino installation. To remove t
 
 ## Export to PDF
 
-[Set up light or dark PDF export with A4 margins on macOS](./docs/pdf-export.md).
+Export light or dark A4 PDFs from Typora’s **File → Export** menu after a one-time setup. [macOS PDF guide](./docs/pdf-export.md)

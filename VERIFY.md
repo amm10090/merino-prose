@@ -17,7 +17,7 @@ A restrained, high-clarity light & dark Typora theme crafted for long-form prose
 - **包与主题编译**　安装包各有五个文件，通过 Typora 官方 schema、ZIP 校验及本机 Typora 2.0.0-beta5 编译。1.2.0 与 1.3.0 各编译 108 组选择，校验明暗映射、语法资源和窗口布局。卡片布局五个区域均输出预期属性，经典停靠使用应用默认属性。重复打包的 1.3.0 字节一致，包内四个资源及清单与源文件一致。 [官方 schema](https://docs.typora.io/schema/theme-1.json) · [主题布局文档](https://docs.typora.io/extensions/themes#layout) · [主题投稿规范](https://github.com/typora/typora-extensions/blob/main/CONTRIBUTING.md#contributing-a-theme)
 - **macOS 原生应用**　隔离副本从本地包安装 1.0.0，随后通过安装对话框升级至 Merino Prose 1.3.0，安装目录与包内容一致。核对主题设置中的五组选项、明暗外观、编辑保存、卡片侧栏与当前文件状态。用独立设置加载紧凑、强调、扁平、衬线和卡片组合。原生 HTML 记录了 Arial、19 px、2.05 行高及自定义段距覆盖，编辑器按独立配置的正文列宽显示。300 节长文能打开并滚动加载后续段落。隔离验证期间，用户现有 Typora 的设置文件校验值保持一致。经用户授权，之后在其已打开的 Typora 窗口用「从本地文件安装」完成 1.3.0 安装。「扩展」页显示 Merino Prose 1.3.0，已安装文件与安装包一致。
 - **浏览器与字体**　用本机 Typora 的 Markdown、主题及导出渲染器生成四种预览。在 1120 和 360 CSS 像素下核对段距与标题、代码样式、宽表内部滚动、长代码、链接、列表、五类提示、数学和 Mermaid。默认浅／深色正文对比度为 15.80:1／16.02:1，抽查的语义文本和代码至少 4.53:1。无额外字体时，浏览器实测西文正文 Helvetica Neue、中文苹方、代码及右对齐数字 Menlo。将 Inter 和 JetBrains Mono 临时加载到验证页面后，西文标题与正文命中 Inter，代码与右对齐数据命中 JetBrains Mono，中文继续使用苹方。数字单元格为 `tabular-nums`，表头保留常规字体。 [浅色预览](./previews/light.html) · [深色预览](./previews/dark.html)
-- **PDF**　macOS beta5 的两类原生问题已定位。排版预设直接修复浅色 PDF 的原生分页边距。深色预设由原生导出生成深色正文，再用本地脚本为纸边和末页空白补齐底色。 [PDF 使用指南](./docs/pdf-export.md)
+- **PDF**　macOS beta5 的两个独立导出配置均经原生菜单验证。浅色配置直接生成 18 mm 边距的 A4 PDF。深色配置可在保存时调用本地工具，将全页深色成品另存到同一目录。 [PDF 使用指南](./docs/pdf-export.md)
 - **Word**　本机 CLI 经 Pandoc 成功生成 DOCX，检查了正文、样式和 Mermaid SVG 部件。Pandoc 报告缺少 `rsvg-convert`，SVG 的栅格回退和 Microsoft Word 内的视觉效果未验证。该次 CLI 导出用来验证文件生成，主题内 CSS 无法映射到 Word 样式。
 
 应用管理的搜索匹配和编辑选区按主题颜色变量核对了对比度。侧栏悬停、按下的颜色通过渲染验证，后台自动化未覆盖全部手势、双文档分栏和检查器组合。Windows、Linux 及地区化字体的实际命中仍需相应系统复核。beta5 无界面 WebKit 导出日志报告扩展桥接方法缺失，最终 HTML 预览使用本机主题编译器与导出渲染器，数学 SVG 来自本机 Typora 的原生导出。
@@ -50,6 +50,14 @@ python3 scripts/check-pdf.py stress-fixed-dark.pdf --paper dark --min-margin 16 
 ```
 
 贴边和纸色以 PDF 渲染测量，正文文本用 PDF 边界框独立复核。对带测试页眉或页脚的输出，用 `--exclude-line` 排除对应整行。复测只覆盖 macOS beta5、A4 与上述样文。较新 Typora 版本、其他纸张和带自定义页眉页脚的成品预设未认证。1.3.0 包未改，原 108 组合的编译验证仍通过。 [操作步骤](./docs/pdf-export.md) · [Typora 导出文档](https://docs.typora.io/guide/export)
+
+## macOS PDF 导出后命令
+
+- 在 Typora 2.0.0-beta5 的隔离配置中，以 1.3.0 主题从 **文件 → 导出**运行两个命名配置。加入两个外链的压力样文均为四页，浅色四边 `#ffffff`，补底后深色四边 `#0d1117`，可见内容四边距均至少 18.0 mm（按 0.1 mm 计）。补底前后的页框、逐页可提取文本、单词坐标及链接目标和范围一致。
+- 回调探针确认 beta5 用独立环境变量传递 `${outputPath}`，由 `/bin/zsh` 在双引号内展开为一个参数。包含空格、中文、引号、分号、反斜线、`$HOME` 和字面 `${outputPath}` 的成品文件名均能保留。
+- 已存在 `-dark.pdf` 和同名序列中的悬空符号链接时，真实菜单导出生成 `-dark-3.pdf`。源 Markdown 和已存在的 PDF 校验值一致。尝试用原生导出重用已有的原生 PDF 名称时，Typora 提示确认替换，测试选择了取消。另以四个并发进程核对互斥发布，分别生成不同编号。无效输入及手动模式的重名返回错误且不报告成品路径。
+
+用户在两个独立配置中手动应用设置，深色配置需要单独启用回调。 [一次性配置步骤](./docs/pdf-export.md)
 
 ## 首页图片
 
