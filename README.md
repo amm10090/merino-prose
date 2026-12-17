@@ -43,7 +43,3 @@ Body type can be sans serif, serif, or system default. Installed Inter and JetBr
 3. Choose **Merino Prose** in the theme menu or in **Preferences → View**. Select it for both light and dark themes to follow your system appearance.
 
 Installing the package also updates an existing Merino installation. To remove the theme, use **Preferences → Extensions**. [Official Typora installation guide](https://docs.typora.io/extensions/themes#packaging)
-
-## Export to PDF
-
-Export light or dark A4 PDFs from Typora’s **File → Export** menu after a one-time setup. [macOS PDF guide](./docs/pdf-export.md)
