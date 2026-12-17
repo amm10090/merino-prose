@@ -34,8 +34,7 @@
 
 /* The beta5 exporter omits data-text on the icon container. Use its label. */
 .typora-export-content .md-alert-title:has(.md-alert-text-container:not([data-text]))::after {
-  content: attr(aria-label);
-  margin-inline-start: 0.45em;
+  content: "\2002" attr(aria-label);
 }
 .typora-export-content .md-alert-text-container:not([data-text])::after {
   content: none;

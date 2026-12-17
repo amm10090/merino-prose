@@ -68,7 +68,7 @@ python3 scripts/check-pdf.py stress-fixed-dark.pdf --paper dark --min-margin 16 
 ```sh
 python3 scripts/package-merino.py
 node scripts/check-merino.mjs
-shasum -a 256 dist/local-preview.merino-1.3.0.typora-theme
+shasum -a 256 dist/amm10090.merino-1.4.0.typora-theme
 ```
 
 `check-merino.mjs` 比较当前包与源文件，并编译 `dist/` 中可用版本的选项矩阵。若应用装在其他位置，将其 `Contents/Resources/Renderer` 作为脚本参数。用 Python 3.11+ 的 `tomllib` 读取解包的 `theme.toml`，再用 JSON Schema 验证器校验官方 schema。核对重打包时，可比较两次构建的 SHA-256。 [官方主题 schema](https://docs.typora.io/schema/theme-1.json)

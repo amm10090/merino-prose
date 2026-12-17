@@ -9,10 +9,18 @@ const renderer = process.argv[2] ?? "/Applications/Typora.app/Contents/Resources
 const { m: compile } = await import(pathToFileURL(join(renderer, "assets/index-Dl31Skgw.js")));
 const project = fileURLToPath(new URL("../", import.meta.url));
 const theme = "themes/merino";
-const id = "local-preview.merino";
-const resources = ["merino-dark.json", "merino-light.json", "theme.css", "theme.toml"];
+const previewId = "local-preview.merino";
 const manifest = "typora-extension.json";
-const entries = [manifest, ...resources.map((name) => `${theme}/${name}`)].sort();
+const current = JSON.parse(readFileSync(join(project, manifest), "utf8"));
+const themeFiles = ["merino-dark.json", "merino-light.json", "theme.css", "theme.toml"];
+const fonts = [
+  "fonts/Inter/InterVariable.woff2",
+  "fonts/Inter/InterVariable-Italic.woff2",
+  "fonts/JetBrainsMono/JetBrainsMono-Regular.woff2",
+  "fonts/JetBrainsMono/JetBrainsMono-Italic.woff2",
+];
+const releaseFiles = [...fonts, "fonts/Inter/LICENSE.txt", "fonts/JetBrainsMono/OFL.txt"];
+const galleryFiles = ["README.md", "cover.webp"];
 const choices = {
   density: ["comfortable", "compact", "relaxed"],
   headings: ["minimal", "accented", "article"],
@@ -27,9 +35,15 @@ const density = {
   relaxed: ["1.94", "860px", "1.25em", "1em", "1.65em"],
 };
 
-for (const version of ["1.0.0", "1.1.0", "1.2.0", "1.3.0"]) {
+const previews = ["1.0.0", "1.1.0", "1.2.0", "1.3.0"].map((version) => ({ id: previewId, version }));
+for (const { id, version } of [...previews, current]) {
   const archive = join(project, "dist", `${id}-${version}.typora-theme`);
-  if (version !== "1.3.0" && !existsSync(archive)) continue;
+  const isRelease = id !== previewId;
+  if (!isRelease && version !== "1.3.0" && !existsSync(archive)) continue;
+  const resources = isRelease ? [...themeFiles, ...releaseFiles] : themeFiles;
+  const entries = [manifest, ...resources.map((name) => `${theme}/${name}`)];
+  if (isRelease) entries.push("LICENSE", "LICENSE-Primer.txt", ...galleryFiles);
+  entries.sort();
   const name = version === "1.0.0" ? "Merino" : "Merino Prose";
   execFileSync("unzip", ["-tq", archive]);
   const names = execFileSync("unzip", ["-Z1", archive], { encoding: "utf8" }).trim().split("\n");
@@ -42,10 +56,15 @@ for (const version of ["1.0.0", "1.1.0", "1.2.0", "1.3.0"]) {
   assert.equal(metadata.version, version);
   assert.deepEqual(metadata.tags, ["Theme"]);
   assert.deepEqual(metadata.contributes, { themes: [theme] });
-  assert.ok(Object.keys(metadata).every((key) => ["id", "name", "version", "description", "tags", "contributes"].includes(key)));
-  if (version === "1.3.0") {
-    for (const entry of entries) assert.deepEqual(unpack(entry), readFileSync(join(project, entry)), entry);
+  const manifestKeys = ["id", "name", "version", "description", "tags", "contributes"];
+  if (isRelease) {
+    manifestKeys.push("author", "keywords");
+    for (const entry of entries) {
+      const source = galleryFiles.includes(entry) ? join("previews", "gallery", entry) : entry;
+      assert.deepEqual(unpack(entry), readFileSync(join(project, source)), entry);
+    }
   }
+  assert.ok(Object.keys(metadata).every((key) => manifestKeys.includes(key)));
 
   const apply = (variants) => compile({
     id: `${id}/merino`,
@@ -70,6 +89,9 @@ for (const version of ["1.0.0", "1.1.0", "1.2.0", "1.3.0"]) {
     const compiled = apply(selected);
     const label = `${version} ${JSON.stringify(selected)}`;
     assert.deepEqual(compiled.warnings, [], label);
+    if (isRelease) {
+      for (const font of fonts) assert.ok(compiled.css.includes(font), `${label} ${font}`);
+    }
     assert.doesNotMatch(compiled.css, /(--[\w-]+):\s*var\(\1\)/, label);
     for (const mode of ["light", "dark"]) {
       const syntax = compiled.syntax[mode];

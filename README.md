@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://docs.typora.io/extensions/themes#packaging"><img src="./previews/badges/typora.svg" alt="Compatible with Typora 2" width="82" height="24"></a>
-  <a href="#install-in-typora-2"><img src="./previews/badges/version.svg" alt="Theme package version 1.3.0" width="66" height="24"></a>
+  <a href="#install-in-typora-2"><img src="./previews/badges/version.svg" alt="Theme package version 1.4.0" width="66" height="24"></a>
   <a href="#light-and-dark"><img src="./previews/badges/appearance.svg" alt="Light and dark appearances" width="101" height="24"></a>
 </p>
 
 <p align="center">
-  <strong><a href="./dist/local-preview.merino-1.3.0.typora-theme">Download Merino Prose</a></strong>
+  <strong><a href="https://github.com/amm10090/merino-prose/releases/tag/v1.4.0">Download Merino Prose</a></strong>
   &nbsp;·&nbsp; <a href="#install-in-typora-2">Install</a>
   &nbsp;·&nbsp; <a href="./example.md">Sample document</a>
 </p>
@@ -34,12 +34,18 @@ Typora's automatic appearance follows your system between light and dark.
 
 Choose comfortable, compact, or relaxed spacing, minimal, accented, or article headings, and flat or card-style code blocks. Use a classic docked workspace or a card layout.
 
-Body type can be sans serif, serif, or system default. Installed Inter and JetBrains Mono take priority in the default font stacks, with local fallbacks for Latin and Chinese text. Typora's personal typography settings take precedence.
+Body type can be sans serif, serif, or system default. Bundled Inter and JetBrains Mono take priority in the default font stacks, with local fallbacks for Latin and Chinese text. Typora's personal typography settings take precedence.
 
 ## Install in Typora 2
 
-1. Open the [theme package](./dist/local-preview.merino-1.3.0.typora-theme) and click **Download raw file**.
+1. Download `amm10090.merino-1.4.0.typora-theme` from the [1.4.0 release](https://github.com/amm10090/merino-prose/releases/tag/v1.4.0).
 2. Double-click the downloaded `.typora-theme` and confirm installation, or use **Preferences → View → Install from Local File**.
 3. Choose **Merino Prose** in the theme menu or in **Preferences → View**. Select it for both light and dark themes to follow your system appearance.
 
-Installing the package also updates an existing Merino installation. To remove the theme, use **Preferences → Extensions**. [Official Typora installation guide](https://docs.typora.io/extensions/themes#packaging)
+The earlier `local-preview.merino` package can appear as a separate theme. Select the new Merino Prose installation and remove the preview from **Preferences → Extensions** if you no longer use it. [Official Typora installation guide](https://docs.typora.io/extensions/themes#packaging)
+
+## License and credits
+
+Merino Prose is free to install and use for personal and work writing, including commercial work. The theme's license leaves your documents and exports unrestricted. [Merino Prose License](./LICENSE)
+
+The package includes Inter and JetBrains Mono under their SIL Open Font License 1.1 terms. Rex Merino inspired the palette. GitHub Primer's MIT notice is included for the credited palette values. [Inter](https://github.com/rsms/inter/releases/tag/v4.1) · [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono/releases/tag/v2.304) · [Rex](https://www.superlogical.com/rex) · [Primer](./LICENSE-Primer.txt)

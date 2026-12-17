@@ -1,7 +1,8 @@
 #:schema https://docs.typora.io/schema/theme-1.json
 name = "Merino Prose"
 description = "A restrained, high-clarity light & dark Typora theme crafted for long-form prose and technical writing — layered cool-slate surfaces, hairline geometry, and a single cobalt-blue accent."
-version = "1.3.0"
+author = "amm10090"
+version = "1.4.0"
 color-scheme = "auto"
 css = "theme.css"
 
@@ -25,15 +26,15 @@ syntax-marker = "$muted"
 del = "$muted"
 alert-note = "$link"
 
-# Page, text and caret follow the Rex terminal. Text selection uses a stronger
-# accent blend so Typora can retain the document's foreground color.
+# Rex Merino inspired the cool slate palette. The selection blend
+# retains Typora's document foreground color.
 [vars.light]
 bg = "#ffffff"
 text = "#1f2328"
 caret = "#0969da"
 accent = "#0969da"
 link = "#0969da"
-muted = "#696d71"
+muted = "#565c63"
 surface = "#f6f7f8"
 surface-hover = "rgb(31 35 40 / 0.041)"
 code-bg = "#f8f9fb"
@@ -67,7 +68,7 @@ text = "#e6edf3"
 caret = "#2f81f7"
 accent = "#2f81f7"
 link = "#58a6ff"
-muted = "#82878c"
+muted = "#999fa5"
 surface = "#222427"
 surface-hover = "rgb(230 237 243 / 0.042)"
 code-bg = "#0f1319"
@@ -94,6 +95,28 @@ alert-tip-bg = "#162822"
 alert-important-bg = "color-mix(in srgb, $alert-important 13%, $bg)"
 alert-warning-bg = "#27241f"
 alert-caution-bg = "#2e2125"
+
+[[fonts]]
+family = "Inter"
+src = "fonts/Inter/InterVariable.woff2"
+weight = "100 900"
+
+[[fonts]]
+family = "Inter"
+src = "fonts/Inter/InterVariable-Italic.woff2"
+weight = "100 900"
+style = "italic"
+
+[[fonts]]
+family = "JetBrains Mono"
+src = "fonts/JetBrainsMono/JetBrainsMono-Regular.woff2"
+weight = 400
+
+[[fonts]]
+family = "JetBrains Mono"
+src = "fonts/JetBrainsMono/JetBrainsMono-Italic.woff2"
+weight = 400
+style = "italic"
 
 # Relative sizes follow the editor font size selected in Typora.
 [elements.headings]

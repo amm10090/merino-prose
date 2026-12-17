@@ -16,18 +16,33 @@ metadata = json.loads(manifest.read_text(encoding="utf-8"))
 version = metadata["version"]
 theme_dir = "themes/merino"
 if (
-    metadata.get("id") != "local-preview.merino"
+    metadata.get("id") not in {"local-preview.merino", "amm10090.merino"}
     or metadata.get("name") != "Merino Prose"
     or metadata.get("tags") != ["Theme"]
     or metadata.get("contributes") != {"themes": [theme_dir]}
-    or set(metadata) - {"id", "name", "version", "description", "tags", "contributes"}
+    or set(metadata) - {"id", "name", "version", "description", "author", "keywords", "tags", "contributes"}
     or not re.fullmatch(r"\d+\.\d+\.\d+", version)
 ):
     raise SystemExit("Expected a themes-only Merino Prose manifest with a release version.")
 
-theme_files = ("merino-dark.json", "merino-light.json", "theme.css", "theme.toml")
-entries = [manifest.name, *(f"{theme_dir}/{name}" for name in theme_files)]
-files = {entry: (source / entry).read_bytes() for entry in sorted(entries)}
+theme_files = ["merino-dark.json", "merino-light.json", "theme.css", "theme.toml"]
+paths = {manifest.name: manifest}
+if metadata["id"] == "amm10090.merino":
+    theme_files.extend([
+        "fonts/Inter/InterVariable.woff2",
+        "fonts/Inter/InterVariable-Italic.woff2",
+        "fonts/Inter/LICENSE.txt",
+        "fonts/JetBrainsMono/JetBrainsMono-Regular.woff2",
+        "fonts/JetBrainsMono/JetBrainsMono-Italic.woff2",
+        "fonts/JetBrainsMono/OFL.txt",
+    ])
+    gallery = source / "previews" / "gallery"
+    if not gallery.is_dir():
+        gallery = source
+    paths.update({name: source / name for name in ("LICENSE", "LICENSE-Primer.txt")})
+    paths.update({name: gallery / name for name in ("README.md", "cover.webp")})
+paths.update({f"{theme_dir}/{name}": source / theme_dir / name for name in theme_files})
+files = {entry: paths[entry].read_bytes() for entry in sorted(paths)}
 
 # Python 3.9 on macOS can package the fixed set of resources. The full TOML
 # schema and compiled theme are validated separately.
